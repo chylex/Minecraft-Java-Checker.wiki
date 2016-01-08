@@ -38,7 +38,7 @@ jar{
 }
 ```
 
-## Manually downloading the Java Checker shading file
+## Manually downloading the shading library
 
 Download [Java Checker (Shading)](http://minecraft.curseforge.com/projects/java-version-checker/files/2274255) and place it in the **libs** folder.
 
