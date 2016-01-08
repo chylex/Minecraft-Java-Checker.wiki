@@ -20,10 +20,6 @@ dependencies{
 
 <your mod info is somewhere here>
 
-minecraft{
-    srgExtra "PK: chylex/javacheck <yourmodname>/shade/javacheck"
-}
-
 reobf{
     jar{
         extraLines "PK: chylex/javacheck bsm/javacheck"
