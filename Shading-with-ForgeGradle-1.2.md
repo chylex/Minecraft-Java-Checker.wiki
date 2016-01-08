@@ -16,7 +16,7 @@ repositories{
 }
 
 dependencies{
-    files('libs/JavaCheckerShade  MC-UNIVERSAL  v1.3.jar')
+    shade "chylex.javacheck:JavaChecker:v1.2-b1"
 }
 
 <your mod info is somewhere here>
@@ -58,7 +58,7 @@ repositories{
 }
 
 dependencies{
-    shade "chylex.javacheck:JavaChecker:v1.2-b1"
+    files('libs/JavaCheckerShade  MC-UNIVERSAL  v1.3.jar')
 }
 
 <your mod info is somewhere here>
