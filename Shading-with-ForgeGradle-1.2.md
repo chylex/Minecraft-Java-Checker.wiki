@@ -50,13 +50,6 @@ configurations{
 
 <your buildscript info is somewhere here>
 
-repositories{
-    maven{
-        name "tterrag Repo"
-        url "http://maven.tterrag.com/"
-    }
-}
-
 dependencies{
     files('libs/JavaCheckerShade  MC-UNIVERSAL  v1.3.jar')
 }
