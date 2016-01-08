@@ -22,7 +22,7 @@ dependencies{
 
 reobf{
     jar{
-        extraLines "PK: chylex/javacheck bsm/javacheck"
+        extraLines "PK: chylex/javacheck <yourmodname>/javacheck"
     }
 }
 
