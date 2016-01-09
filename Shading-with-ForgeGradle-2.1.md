@@ -1,6 +1,44 @@
 ## Using Maven repository to download Java Checker
 
-Currently unavailable (the Maven repository has outdated files).
+```
+configurations{
+    shade
+    compile.extendsFrom shade
+}
+
+<your buildscript info is somewhere here>
+
+repositories{
+    maven{
+        name "tterrag Repo"
+        url "http://maven.tterrag.com/"
+    }
+}
+
+dependencies{
+    shade "chylex.javacheck:JavaChecker:v1.3-b2"
+}
+
+<your mod info is somewhere here>
+
+reobf{
+    jar{
+        extraLines "PK: chylex/javacheck <yourmodname>/shade/javacheck"
+    }
+}
+
+jar{
+    configurations.shade.each{ dep ->
+        from(project.zipTree(dep)){
+            exclude 'META-INF', 'META-INF/**', 'mcmod.info'
+        }
+    }
+  
+    manifest{
+        attributes 'TweakClass': '<yourmodname>.shade.javacheck.Java<version>Checker'
+    }
+}
+```
 
 ## Manually downloading the shading library
 
