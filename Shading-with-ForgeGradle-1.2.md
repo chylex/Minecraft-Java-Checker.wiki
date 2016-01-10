@@ -28,7 +28,7 @@ minecraft{
 jar{
     configurations.shade.each{ dep ->
         from(project.zipTree(dep)){
-            exclude 'META-INF', 'META-INF/**', 'mcmod.info'
+            exclude 'META-INF', 'META-INF/**'
         }
     }
   
