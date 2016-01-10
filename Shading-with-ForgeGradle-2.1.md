@@ -16,7 +16,7 @@ repositories{
 }
 
 dependencies{
-    shade "chylex.javacheck:JavaChecker:v1.3-b2"
+    shade "chylex.javacheck:JavaChecker:v2.0-b3"
 }
 
 <your mod info is somewhere here>
