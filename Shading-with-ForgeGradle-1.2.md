@@ -51,7 +51,7 @@ configurations{
 <your buildscript info is somewhere here>
 
 dependencies{
-    files('libs/JavaCheckerShade  MC-UNIVERSAL  v1.3.jar')
+    files('libs/JavaCheckerShade  MC-UNIVERSAL  v2.0.jar')
 }
 
 <your mod info is somewhere here>
@@ -63,7 +63,7 @@ minecraft{
 jar{
     configurations.shade.each{ dep ->
         from(project.zipTree(dep)){
-            exclude 'META-INF', 'META-INF/**', 'mcmod.info'
+            exclude 'META-INF', 'META-INF/**'
         }
     }
   
